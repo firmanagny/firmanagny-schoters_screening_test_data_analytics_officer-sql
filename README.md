@@ -1,0 +1,2 @@
+# firmanagny-schoters_screening_test_data_analytics_officer-sql
+Define assumptions as needed if you feel there are any ambiguities or deficiencies in the questions. Use SQL queries to process the data, using any database or editor. For each question answer, attach a SS of the results and the query used to create the answer. Ensure the screening test link you submitted is open (anyone with the link can view it).
